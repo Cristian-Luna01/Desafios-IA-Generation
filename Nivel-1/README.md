@@ -27,4 +27,4 @@ A continuación, respondo a los temas de reflexión planteados sobre el uso de l
 *   **Herramienta de IA:** Asistente de IA para depuración, optimización de lógica y refactorización de código.
 
 ---
-*Nota: Las carpetas `nivel_2_especifico` y `nivel_3_instructor` se irán actualizando conforme avance el programa.*
+*Nota: Cree Las carpetas `nivel_2_especifico` y `nivel_3_instructor` y estas se irán actualizando conforme avance el programa.*
